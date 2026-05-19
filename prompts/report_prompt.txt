@@ -1,0 +1,37 @@
+Generate a Markdown report using only the structured case and retrieved evidence.
+
+Each factual claim should cite source IDs such as [S1] when evidence supports it.
+If evidence is missing, say insufficient evidence or missing evidence.
+
+Required structure:
+
+# VariantScope Evidence Review Report
+
+## 1. Case Summary
+- Gene:
+- Variant:
+- Submitted phenotypes:
+- Scope: Research evidence review only, not diagnosis.
+
+## 2. Retrieved Evidence Snapshot
+| Source | Evidence Type | Key Finding | Confidence | Link or Citation |
+|---|---|---|---|---|
+
+## 3. Gene Disease Relevance
+
+## 4. Variant Evidence
+
+## 5. Phenotype Match
+
+## 6. Literature Evidence
+
+## 7. Population Frequency and Constraint Signals
+
+## 8. Evidence Strength
+
+## 9. Missing Evidence
+
+## 10. Expert Review Checklist
+
+## 11. Final Non Clinical Interpretation Support
+

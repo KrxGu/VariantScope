@@ -1,0 +1,25 @@
+[
+  {
+    "source": "PubMed demo evidence",
+    "title": "MECP2 and Rett syndrome literature overview",
+    "gene": "MECP2",
+    "variant": "",
+    "evidence_type": "literature",
+    "key_finding": "Published literature supports MECP2 involvement in Rett syndrome biology and neurodevelopmental phenotypes.",
+    "content": "This local literature placeholder summarizes established MECP2 and Rett syndrome evidence for demonstration. It is not a substitute for live PubMed review.",
+    "confidence": "demo literature summary",
+    "link_or_citation": "Local demo PubMed-style summary"
+  },
+  {
+    "source": "Population frequency demo",
+    "title": "MECP2 p.Arg168* population frequency placeholder",
+    "gene": "MECP2",
+    "variant": "p.Arg168*",
+    "evidence_type": "population_frequency",
+    "key_finding": "Complete population frequency evidence is not available in the local demo dataset.",
+    "content": "The local demo dataset does not include complete population frequency or constraint evidence for this variant.",
+    "confidence": "missing evidence",
+    "link_or_citation": "Local demo missing-evidence marker"
+  }
+]
+

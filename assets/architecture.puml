@@ -1,0 +1,24 @@
+@startuml VariantScope_Architecture
+title VariantScope MVP Architecture
+actor "Researcher / Clinician\nExpert Reviewer" as User
+rectangle "Streamlit App" as UI
+rectangle "Evidence Pipeline" as Pipeline
+database "Local Demo Evidence" as Evidence
+rectangle "Retriever" as Retriever
+rectangle "Gemma Client\nMock/Ollama-compatible" as Gemma
+rectangle "Grounding Audit" as Audit
+rectangle "Markdown Export" as Export
+User --> UI
+UI --> Pipeline
+Evidence --> Pipeline
+Pipeline --> Retriever
+Retriever --> Gemma
+Gemma --> Audit
+Audit --> UI
+UI --> Export
+note bottom
+Research use only. Not diagnosis.
+Expert review required.
+end note
+@enduml
+

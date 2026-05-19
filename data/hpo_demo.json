@@ -1,0 +1,25 @@
+[
+  {
+    "source": "HPO-style demo evidence",
+    "title": "Rett syndrome phenotype profile",
+    "gene": "MECP2",
+    "variant": "",
+    "evidence_type": "phenotype_ontology",
+    "key_finding": "Rett syndrome is commonly associated with developmental regression, loss of speech, hand stereotypies, and seizures.",
+    "content": "Demo phenotype evidence links Rett syndrome-like presentations with developmental regression, loss of speech, hand stereotypies, and seizures.",
+    "confidence": "demo curated",
+    "link_or_citation": "Local demo HPO-style record"
+  },
+  {
+    "source": "HPO-style demo evidence",
+    "title": "Cystic fibrosis phenotype profile",
+    "gene": "CFTR",
+    "variant": "",
+    "evidence_type": "phenotype_ontology",
+    "key_finding": "Cystic fibrosis can involve chronic sinopulmonary disease and pancreatic insufficiency.",
+    "content": "Demo phenotype evidence for cystic fibrosis includes chronic sinopulmonary disease and pancreatic insufficiency.",
+    "confidence": "demo curated",
+    "link_or_citation": "Local demo HPO-style record"
+  }
+]
+

@@ -1,0 +1,38 @@
+[
+  {
+    "gene": "MECP2",
+    "variant": "p.Arg168*",
+    "phenotypes": [
+      "developmental regression",
+      "seizures",
+      "loss of speech",
+      "hand stereotypies"
+    ],
+    "disease_context": "Rett syndrome"
+  },
+  {
+    "gene": "CFTR",
+    "variant": "p.Phe508del",
+    "phenotypes": ["chronic sinopulmonary disease", "pancreatic insufficiency"],
+    "disease_context": "cystic fibrosis"
+  },
+  {
+    "gene": "PAH",
+    "variant": "c.1222C>T",
+    "phenotypes": ["elevated phenylalanine", "developmental delay"],
+    "disease_context": "phenylketonuria"
+  },
+  {
+    "gene": "DMD",
+    "variant": "exon deletion",
+    "phenotypes": ["progressive muscle weakness", "elevated creatine kinase"],
+    "disease_context": "Duchenne muscular dystrophy"
+  },
+  {
+    "gene": "BRCA1",
+    "variant": "loss-of-function variant",
+    "phenotypes": ["family history of breast cancer", "family history of ovarian cancer"],
+    "disease_context": "hereditary breast and ovarian cancer risk"
+  }
+]
+

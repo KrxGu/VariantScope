@@ -1,0 +1,25 @@
+[
+  {
+    "source": "ClinVar-style demo evidence",
+    "title": "MECP2 p.Arg168* curated variant record",
+    "gene": "MECP2",
+    "variant": "p.Arg168*",
+    "evidence_type": "variant_database",
+    "key_finding": "MECP2 p.Arg168* has been reported in association with Rett syndrome in curated variant evidence.",
+    "content": "MECP2 p.Arg168* / c.502C>T is represented here as curated demo evidence associated with Rett syndrome. This record is included for research evidence review only and is not a clinical assertion.",
+    "confidence": "demo curated",
+    "link_or_citation": "Local demo ClinVar-style record"
+  },
+  {
+    "source": "ClinVar-style demo evidence",
+    "title": "CFTR p.Phe508del curated variant record",
+    "gene": "CFTR",
+    "variant": "p.Phe508del",
+    "evidence_type": "variant_database",
+    "key_finding": "CFTR p.Phe508del is a well-known cystic fibrosis-associated variant in curated variant evidence.",
+    "content": "CFTR p.Phe508del is included as optional demo evidence for cystic fibrosis evidence review.",
+    "confidence": "demo curated",
+    "link_or_citation": "Local demo ClinVar-style record"
+  }
+]
+
